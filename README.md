@@ -1,0 +1,1 @@
+A collection of my solutions to HackerRank challenges. This repository showcases my progress in problem-solving, algorithms, and data structures, while strengthening my programming fundamentals and coding skills.
